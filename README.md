@@ -1,2 +1,3 @@
-# nexora-control-panel
-Nexora Control Panel is a modern open-source platform for managing VPN, proxy, tunneling protocols and network services from a unified web interface.
+Nexora Control Panel
+One Panel. Every Protocol.
+Modern open-source control panel for VPN, proxy, tunneling protocols and server management.
